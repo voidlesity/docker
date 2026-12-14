@@ -10,7 +10,7 @@ services:
     labels:
       arcane.icon: matrix-light
   rtc-jwt:
-    image: ghcr.io/element-hq/lk-jwt-service:latest
+    image: ghcr.io/element-hq/lk-jwt-service:0.10.1
     restart: unless-stopped
     env_file: "jwt.env"
     network_mode: "host"
